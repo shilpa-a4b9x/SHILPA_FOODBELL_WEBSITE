@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign Up - Foodbell</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html" class="logo">FOOD<span>BELL</span></a>
+
+    <ul class="nav-links">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#menu">Menu</a></li>
+        <li><a href="index.html#offers">Offers</a></li>
+        <li><a href="index.html#reviews">Reviews</a></li>
+        <li><a href="signup.html" data-page="signup.html">Sign Up</a></li>
+    </ul>
+
+    <div class="nav-right">
+        <button class="menu-toggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+        <button class="btn" data-goto="order">Order Now</button>
+    </div>
+</nav>
+
+<section class="page-section">
+    <div class="auth-wrap">
+        <div class="auth-card">
+
+            <div class="success-box" id="signupSuccess">
+                <div style="font-size:50px;">🎉</div>
+                <h3>Welcome, <span class="welcome-name">Friend</span>!</h3>
+                <p>Your FOODBELL account has been created.</p>
+                <a href="order.html" class="btn">Start Ordering</a>
+            </div>
+
+            <form id="signupForm" novalidate>
+                <h2>Create your <span>account</span></h2>
+                <p class="subtitle">Sign up to order food and unlock member offers.</p>
+
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" placeholder="e.g. Rahul Sharma" autocomplete="name">
+                    <div class="error-text">Please enter your full name (min 3 characters)</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="you@gmail.com" autocomplete="email">
+                    <div class="error-text">Only @gmail.com or @email.com addresses are accepted</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" placeholder="10-digit mobile number" autocomplete="tel">
+                    <div class="error-text">Please enter a valid 10-digit phone number</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="At least 6 characters" autocomplete="new-password">
+                    <div class="error-text">Password must be at least 6 characters</div>
+                </div>
+
+                <button type="submit" class="btn form-submit">Sign Up</button>
+
+                <p class="auth-footer">Already have an account? <a href="signup.html">Log in</a></p>
+            </form>
+
+        </div>
+    </div>
+</section>
+
+<footer>
+    <h2>FOODBELL</h2>
+    <p>Delicious Food • Fast Delivery • Happy Customers</p>
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="order.html">Order Now</a>
+        <a href="signup.html">Sign Up</a>
+        <a href="#" data-open="download-modal">Download App</a>
+    </div>
+    <p style="margin-top:14px;">© 2026 FOODBELL. All Rights Reserved.</p>
+</footer>
+
+<div class="modal-overlay" id="downloadModal">
+    <div class="modal-box">
+        <button class="modal-close" aria-label="Close">✕</button>
+        <div class="emoji-big">📱</div>
+        <h3>Get the FOODBELL App</h3>
+        <p>Order faster, track deliveries live, and unlock app-only offers.</p>
+        <div class="store-buttons">
+            <a class="store-btn" href="https://play.google.com/store" target="_blank" rel="noopener">
+                <span class="icon">▶</span> Get it on Google Play
+            </a>
+            <a class="store-btn" href="https://www.apple.com/app-store/" target="_blank" rel="noopener">
+                <span class="icon"></span> Download on the App Store
+            </a>
+        </div>
+    </div>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/signup.js"></script>
+</body>
+</html>
